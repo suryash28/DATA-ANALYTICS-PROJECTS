@@ -1,0 +1,8 @@
+Datasets/
+dataset/
+data/
+*.csv
+*.sqlite
+*.db
+*.zip
+.ipynb_checkpoints/
